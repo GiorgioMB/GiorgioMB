@@ -2,7 +2,9 @@
 
 PhD student in Statistics at the University of Chicago. Website: [giorgiomb.github.io](https://giorgiomb.github.io/).
 
-My work is on results that can be checked rather than trusted: exact graph curvature from one minimum cut, bounds that certify it without solving transport problems, and diagnostics for when a Monte Carlo error estimate can be believed. Outside research I lift heavy things.
+My work is on results that can be checked rather than trusted. 
+
+Outside research I like to shut my brain down and lift heavy things.
 
 ## Papers and code
 
