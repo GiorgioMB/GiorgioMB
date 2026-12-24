@@ -11,7 +11,7 @@ Outside research I like to shut my brain down and lift heavy things.
 
 **The Min-Cut Formulation of Ollivier–Ricci Curvature** ([arXiv:2611.32528](https://arxiv.org/abs/2611.32528)). The code is in [orcut](https://github.com/GiorgioMB/orcut), and the solver on its own is the Python package [faster-or-curvature](https://pypi.org/project/faster-or-curvature/) ([source](https://github.com/GiorgioMB/faster-or-curvature)). There is an [interactive demo](https://giorgiomb.github.io/projects/min-cut/).
 
-**Bridge Sampling Diagnostics**, with Aki Vehtari ([arXiv:2508.14487](https://arxiv.org/abs/2508.14487)). The code is in [bridgesamplingparetok](https://github.com/GiorgioMB/bridgesamplingparetok). The Monte Carlo standard error and a CmdStanR method are merged into the [bridgesampling](https://github.com/quentingronau/bridgesampling) R package.
+**Bridge Sampling Diagnostics**, with Aki Vehtari ([arXiv:2508.14487](https://arxiv.org/abs/2508.14487)). The Monte Carlo standard error and a CmdStanR method are merged into the [bridgesampling](https://github.com/quentingronau/bridgesampling) R package.
 
 Coursework and smaller projects are in [UndergradProjects](https://github.com/GiorgioMB/UndergradProjects) and [GradProjects](https://github.com/GiorgioMB/GradProjects).
 
