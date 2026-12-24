@@ -7,10 +7,9 @@ My work is on results that can be checked rather than trusted.
 Outside research I like to shut my brain down and lift heavy things.
 
 ## Papers and code
+**Local Limits and Fast Bounds for Ollivier–Ricci Curvature**, with Tebe Nigrelli ([arXiv:2603.13535](https://arxiv.org/abs/2603.13535)). The experiments are in [Curvature-Transfer-Code](https://github.com/GiorgioMB/Curvature-Transfer-Code) and the Lean proof in [BF-OR-Lean](https://github.com/GiorgioMB/BF-OR-Lean). There is an [interactive demo](https://giorgiomb.github.io/projects/local-data/)
 
 **The Min-Cut Formulation of Ollivier–Ricci Curvature** ([arXiv:2611.32528](https://arxiv.org/abs/2611.32528)). The code is in [orcut](https://github.com/GiorgioMB/orcut), and the solver on its own is the Python package [faster-or-curvature](https://pypi.org/project/faster-or-curvature/) ([source](https://github.com/GiorgioMB/faster-or-curvature)). There is an [interactive demo](https://giorgiomb.github.io/projects/min-cut/).
-
-**Local Limits and Fast Bounds for Ollivier–Ricci Curvature**, with Tebe Nigrelli ([arXiv:2603.13535](https://arxiv.org/abs/2603.13535)). The experiments are in [Curvature-Transfer-Code](https://github.com/GiorgioMB/Curvature-Transfer-Code) and the Lean proof in [BF-OR-Lean](https://github.com/GiorgioMB/BF-OR-Lean).
 
 **Bridge Sampling Diagnostics**, with Aki Vehtari ([arXiv:2508.14487](https://arxiv.org/abs/2508.14487)). The code is in [bridgesamplingparetok](https://github.com/GiorgioMB/bridgesamplingparetok). The Monte Carlo standard error and a CmdStanR method are merged into the [bridgesampling](https://github.com/quentingronau/bridgesampling) R package.
 
